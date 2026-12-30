@@ -1,42 +1,131 @@
 <h1 align="center"> \o/ Hi, I'm Borja </h1>
 
 <p align="center">
-  <img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845ddace98922f741c07f099bf" width="30%" title="Space" alt="Space">
+  <img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845ddace98922f741c07f099bf" width="26%" title="Space" alt="Space">
+</p>
+
+<p align="center">
+  <b>AI/Data Platform @ Fever</b><br>
+  <a href="https://borjaip.com/">borjaip.com</a> ·
+  <a href="https://borjaip.com/projects/">Projects</a> ·
+  <a href="https://borjaip.com/pkm/">Second Brain</a> ·
+  <a href="https://borjaip.com/posts/">Writing</a> ·
+  <a href="https://www.linkedin.com/in/birigoyen/">LinkedIn</a>
 </p>
 
 ⌬ I build the infra that makes AI go to production. Then I use AI to make better infra decisions. Somewhere in that loop is my job.
 
 ---
 
-### 🖫 Tech Stack
-<!-- https://github.com/inttter/md-badges -->
-<!--![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![FastAPI#](https://img.shields.io/badge/FastAPI-009485.svg?style=for-the-badge&logo=fastapi&logoColor=white) [![Flask](https://img.shields.io/badge/Flask-000?style=for-the-badge&logo=flask&logoColor=fff)](#) ![Docker#](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes#](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white) ![Helm#](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white) [![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)](#) ![AWS#](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-web-services&logoColor=white) [![Microsoft Azure](https://custom-icon-badges.demolab.com/badge/Microsoft%20Azure-0089D6?style=for-the-badge&logo=msazure&logoColor=white)](#) [![ETL](https://custom-icon-badges.demolab.com/badge/ETL-9370DB?style=for-the-badge&logo=etl-logo&logoColor=fff)](#) [![Postgres](https://img.shields.io/badge/Postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)](#)-->
+### Selected work
 
-<!-- https://simpleicons.org/ -->
-<div align="left">
-  <img src="https://cdn.simpleicons.org/python/ffffff" height="40"/>
-  <img src="https://cdn.simpleicons.org/fastapi/ffffff" height="40"/>
-  <img src="https://cdn.simpleicons.org/flask/ffffff" height="40"/>
-  <img src="https://cdn.simpleicons.org/docker/ffffff" height="40"/>
-  <img src="https://cdn.simpleicons.org/kubernetes/ffffff" height="40"/>
-  <img src="https://cdn.simpleicons.org/helm/ffffff" height="40"/>
-  <img src="https://cdn.simpleicons.org/jenkins/ffffff" height="40"/>
-  <img src="https://cdn.simpleicons.org/gnubash/ffffff" height="40"/>
-  <img src="https://cdn.simpleicons.org/postgresql/ffffff" height="40"/>
-  <img src="https://cdn.simpleicons.org/apacheairflow/ffffff" height="40"/>
-  <img src="https://cdn.simpleicons.org/mlflow/ffffff" height="40"/>
-  <img src="https://cdn.simpleicons.org/pytorch/ffffff" height="40"/>
-  <img src="https://cdn.simpleicons.org/langchain/ffffff" height="40"/>
+| | What it is | Stack |
+|---|---|---|
+| [medha](https://github.com/BorjaIP/medha) | Done is not a claim, it is a receipt: a task ledger in plain Markdown where no agent closes a task without a link to the evidence | Rust · Obsidian |
+| [baton](https://github.com/BorjaIP/baton) | Hands a coding agent's session over to another harness when it hits a quota or dies, so the work does not stop | Python · ACP |
+| [chakshu](https://github.com/BorjaIP/chakshu) | Searches my vault and answers with the line to cite, or says it is not there | Python · RAG |
+| [prism](https://github.com/BorjaIP/prism) | Reviews GitHub PRs from the terminal: file tree, delta diffs, AI summaries | Python · Textual |
+| [bskills](https://github.com/BorjaIP/bskills) | Skills that turn the day's ops work into notes my Second Brain can search | Shell · Claude Code · Codex |
+| [pkm](https://github.com/BorjaIP/pkm) | The Second Brain itself: Zettelkasten notes published as a digital garden | Obsidian · Quartz |
+| [homelab](https://github.com/BorjaIP/homelab) | My infrastructure lab, everything as code, where I break things before work | Terraform · Kubernetes |
+
+More, with the longer version: [borjaip.com/projects](https://borjaip.com/projects/)
+
+---
+
+### Now
+
+_as of December 2026_
+
+- **medha** — out as an Obsidian community plugin and in the Hermes marketplace. The point is the receipt, not the tool.
+- **baton** — agent handoffs over ACP: quota, crash or auth failure, another harness continues with the context.
+- **Second Brain** — publishing notes as I write them instead of hoarding them. [The garden](https://borjaip.com/pkm/) is the live half.
+
+---
+
+### Tech
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/python/de73be">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/python/b8338f">
+    <img src="https://cdn.simpleicons.org/python/b8338f" height="34" alt="Python">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/fastapi/de73be">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/fastapi/b8338f">
+    <img src="https://cdn.simpleicons.org/fastapi/b8338f" height="34" alt="FastAPI">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/flask/de73be">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/flask/b8338f">
+    <img src="https://cdn.simpleicons.org/flask/b8338f" height="34" alt="Flask">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/docker/de73be">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/docker/b8338f">
+    <img src="https://cdn.simpleicons.org/docker/b8338f" height="34" alt="Docker">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/kubernetes/de73be">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/kubernetes/b8338f">
+    <img src="https://cdn.simpleicons.org/kubernetes/b8338f" height="34" alt="Kubernetes">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/helm/de73be">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/helm/b8338f">
+    <img src="https://cdn.simpleicons.org/helm/b8338f" height="34" alt="Helm">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/jenkins/de73be">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/jenkins/b8338f">
+    <img src="https://cdn.simpleicons.org/jenkins/b8338f" height="34" alt="Jenkins">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/gnubash/de73be">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/gnubash/b8338f">
+    <img src="https://cdn.simpleicons.org/gnubash/b8338f" height="34" alt="Bash">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/postgresql/de73be">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/postgresql/b8338f">
+    <img src="https://cdn.simpleicons.org/postgresql/b8338f" height="34" alt="Postgres">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/apacheairflow/de73be">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/apacheairflow/b8338f">
+    <img src="https://cdn.simpleicons.org/apacheairflow/b8338f" height="34" alt="Airflow">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/mlflow/de73be">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/mlflow/b8338f">
+    <img src="https://cdn.simpleicons.org/mlflow/b8338f" height="34" alt="MLflow">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/pytorch/de73be">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/pytorch/b8338f">
+    <img src="https://cdn.simpleicons.org/pytorch/b8338f" height="34" alt="PyTorch">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/langchain/de73be">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/langchain/b8338f">
+    <img src="https://cdn.simpleicons.org/langchain/b8338f" height="34" alt="LangChain">
+  </picture>
 </div>
 
 ---
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=BorjaIP&title_color=f4a7c3&text_color=e8d5e8&icon_color=d47fa6&bg_color=0f0a14&border_color=3d1f35&ring_color=f4a7c3&show_icons=true&include_all_commits=true&count_private=true&border_radius=10" height="150"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BorjaIP&layout=compact&title_color=f4a7c3&text_color=e8d5e8&icon_color=d47fa6&bg_color=0f0a14&border_color=3d1f35&border_radius=10" height="150"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./profile/stats-light.svg">
+  <img src="./profile/stats-light.svg" height="160" alt="GitHub stats">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./profile/top-langs-light.svg">
+  <img src="./profile/top-langs-light.svg" height="160" alt="Top languages">
+</picture>
 
 </div>
-
-<!-- ![](https://github-readme-stats.vercel.app/api?username=BorjaIP&theme=dark&hide_border=true&include_all_commits=false&count_private=true)<br/> -->
-<!-- ![](https://github-readme-stats.vercel.app/api/top-langs/?username=BorjaIP&theme=dark&hide_border=true&include_all_commits=true&count_private=false&layout=compact) -->
