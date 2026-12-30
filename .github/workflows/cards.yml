@@ -33,7 +33,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=BorjaIP&layout=compact&langs_count=5&border_radius=10&hide=lua,javascript,typescript,vim%20script,html,css,scss,java,c,procfile,dockerfile&bg_color=0a0a0a&border_color=3d1f35&title_color=de73be&text_color=d4d4d4&icon_color=de73be
+          options: username=BorjaIP&layout=compact&langs_count=3&border_radius=10&hide=lua,javascript,typescript,vim%20script,html,css,scss,java,c,procfile,dockerfile&bg_color=0a0a0a&border_color=3d1f35&title_color=de73be&text_color=d4d4d4&icon_color=de73be
           path: profile/top-langs-dark.svg
           token: ${{ secrets.PAT_1 || secrets.GITHUB_TOKEN }}
 
@@ -41,7 +41,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=BorjaIP&layout=compact&langs_count=5&border_radius=10&hide=lua,javascript,typescript,vim%20script,html,css,scss,java,c,procfile,dockerfile&bg_color=ffffff&border_color=e7d6e3&title_color=b8338f&text_color=3d3d3d&icon_color=b8338f
+          options: username=BorjaIP&layout=compact&langs_count=3&border_radius=10&hide=lua,javascript,typescript,vim%20script,html,css,scss,java,c,procfile,dockerfile&bg_color=ffffff&border_color=e7d6e3&title_color=b8338f&text_color=3d3d3d&icon_color=b8338f
           path: profile/top-langs-light.svg
           token: ${{ secrets.PAT_1 || secrets.GITHUB_TOKEN }}
 
