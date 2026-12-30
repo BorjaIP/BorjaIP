@@ -192,5 +192,5 @@
     </svg>
   
         </g>
-      <style>.header,.stat,.stagger,.rank-text,.rank-circle,.rank-circle-rim{opacity:1!important;animation:none!important}</style></svg>
+      <style>*{animation-delay:0s!important;animation-duration:0s!important;animation-fill-mode:forwards!important}</style></svg>
     
