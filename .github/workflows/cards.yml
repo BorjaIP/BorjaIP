@@ -1,0 +1,54 @@
+name: cards
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Stats dark
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=BorjaIP&show_icons=true&include_all_commits=true&count_private=true&border_radius=10&bg_color=0a0a0a&border_color=3d1f35&title_color=de73be&text_color=d4d4d4&icon_color=de73be&ring_color=de73be
+          path: profile/stats-dark.svg
+          token: ${{ secrets.PAT_1 || secrets.GITHUB_TOKEN }}
+
+      - name: Stats light
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=BorjaIP&show_icons=true&include_all_commits=true&count_private=true&border_radius=10&bg_color=ffffff&border_color=e7d6e3&title_color=b8338f&text_color=3d3d3d&icon_color=b8338f&ring_color=b8338f
+          path: profile/stats-light.svg
+          token: ${{ secrets.PAT_1 || secrets.GITHUB_TOKEN }}
+
+      - name: Top languages dark
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=BorjaIP&layout=compact&langs_count=6&border_radius=10&hide=lua,javascript,typescript,vim%20script,html,css&bg_color=0a0a0a&border_color=3d1f35&title_color=de73be&text_color=d4d4d4&icon_color=de73be
+          path: profile/top-langs-dark.svg
+          token: ${{ secrets.PAT_1 || secrets.GITHUB_TOKEN }}
+
+      - name: Top languages light
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=BorjaIP&layout=compact&langs_count=6&border_radius=10&hide=lua,javascript,typescript,vim%20script,html,css&bg_color=ffffff&border_color=e7d6e3&title_color=b8338f&text_color=3d3d3d&icon_color=b8338f
+          path: profile/top-langs-light.svg
+          token: ${{ secrets.PAT_1 || secrets.GITHUB_TOKEN }}
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile
+          git commit -m "Update profile cards" || exit 0
+          git push
