@@ -50,12 +50,15 @@ jobs:
           python3 - <<'PY'
           from pathlib import Path
 
-          css = ".header,.stat,.stagger,.rank-text,.rank-circle,.rank-circle-rim"
-          override = "<style>" + css + "{opacity:1!important;animation:none!important}</style>"
+          override = (
+              "<style>*{animation-delay:0s!important;"
+              "animation-duration:0s!important;"
+              "animation-fill-mode:forwards!important}</style>"
+          )
 
           for path in Path("profile").glob("*.svg"):
               svg = path.read_text()
-              if "animation:none!important" in svg:
+              if "animation-duration:0s" in svg:
                   continue
               head, tail = svg.rsplit("</svg>", 1)
               path.write_text(head + override + "</svg>" + tail)
