@@ -45,6 +45,21 @@ jobs:
           path: profile/top-langs-light.svg
           token: ${{ secrets.PAT_1 || secrets.GITHUB_TOKEN }}
 
+      - name: Freeze card animations
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+
+          css = ".header,.stat,.stagger,.rank-text,.rank-circle,.rank-circle-rim"
+          override = "<style>" + css + "{opacity:1!important;animation:none!important}</style>"
+
+          for path in Path("profile").glob("*.svg"):
+              svg = path.read_text()
+              if "animation:none!important" in svg:
+                  continue
+              path.write_text(svg.replace("</svg>", override + "</svg>", 1))
+          PY
+
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
