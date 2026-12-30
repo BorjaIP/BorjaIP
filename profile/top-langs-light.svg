@@ -189,8 +189,8 @@
   </g></g>
     </g>
   
-    <style>.header,.stat,.stagger,.rank-text,.rank-circle,.rank-circle-rim{opacity:1!important;animation:none!important}</style></svg>
+    </svg>
   
         </g>
-      </svg>
+      <style>.header,.stat,.stagger,.rank-text,.rank-circle,.rank-circle-rim{opacity:1!important;animation:none!important}</style></svg>
     
