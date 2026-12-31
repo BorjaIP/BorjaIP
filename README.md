@@ -20,7 +20,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile/loop-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./profile/loop-light.svg">
-  <img src="./profile/loop-light.svg" width="540" alt="medha, chakshu and baton: three loops inside the Second Brain">
+  <img src="./profile/loop-light.svg" width="660" alt="medha, chakshu and baton: three loops inside the Second Brain">
 </picture>
 </p>
 
