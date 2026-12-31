@@ -14,6 +14,18 @@
 
 ⌬ I build the infra that makes AI go to production. Then I use AI to make better infra decisions. Somewhere in that loop is my job.
 
+### The loop
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/loop-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./profile/loop-light.svg">
+  <img src="./profile/loop-light.svg" width="540" alt="medha, chakshu and baton: three loops inside the Second Brain">
+</picture>
+</p>
+
+**medha** writes the receipt, **chakshu** reads it back with the line to cite, **baton** hands the session to the next agent when this one dies. All three share the same substrate: the vault.
+
 ---
 
 ### Now
