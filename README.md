@@ -4,19 +4,41 @@
   <img src="https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845ddace98922f741c07f099bf" width="26%" title="Space" alt="Space">
 </p>
 
-**AI/Data Platform @ Fever.** I build the infra that makes AI go to production. Then I use AI to make better infra decisions. Somewhere in that loop is my job.
+<p align="center">
+  <b>AI/Data Platform @ Fever</b><br>
+  <a href="https://borjaip.com/">borjaip.com</a> ·
+  <a href="https://borjaip.com/projects/">Projects</a> ·
+  <a href="https://borjaip.com/pkm/">Second Brain</a> ·
+  <a href="https://borjaip.com/posts/">Writing</a>
+</p>
 
-The longer version of everything here lives on my site: [projects with the write-ups](https://borjaip.com/projects/), [notes from the Second Brain](https://borjaip.com/pkm/) and [posts](https://borjaip.com/posts/).
+⌬ I build the infra that makes AI go to production. Then I use AI to make better infra decisions. Somewhere in that loop is my job.
 
 ---
 
-### Currently
+### Selected work
+
+| | What it is | Stack |
+|---|---|---|
+| [medha](https://github.com/BorjaIP/medha) | Done is not a claim, it is a receipt: a task ledger in plain Markdown where no agent closes a task without a link to the evidence | Rust · Obsidian |
+| [baton](https://github.com/BorjaIP/baton) | Hands a coding agent's session over to another harness when it hits a quota or dies, so the work does not stop | Python · ACP |
+| [chakshu](https://github.com/BorjaIP/chakshu) | Searches my vault and answers with the line to cite, or says it is not there | Python · RAG |
+| [prism](https://github.com/BorjaIP/prism) | Reviews GitHub PRs from the terminal: file tree, delta diffs, AI summaries | Python · Textual |
+| [bskills](https://github.com/BorjaIP/bskills) | Skills that turn the day's ops work into notes my Second Brain can search | Shell · Claude Code · Codex |
+| [pkm](https://github.com/BorjaIP/pkm) | The Second Brain itself: Zettelkasten notes published as a digital garden | Obsidian · Quartz |
+| [homelab](https://github.com/BorjaIP/homelab) | My infrastructure lab, everything as code, where I break things before work | Terraform · Kubernetes |
+
+More, with the longer version: [borjaip.com/projects](https://borjaip.com/projects/)
+
+---
+
+### Now
 
 _as of December 2026_
 
-- **medha** — a task ledger where an agent's task cannot close without a link to the evidence. Obsidian plugin, Hermes marketplace.
-- **baton** — agent handoffs over ACP, so a quota or a crash does not stop the work.
-- **Second Brain** — publishing notes as I write them instead of hoarding them.
+- **medha** — out as an Obsidian community plugin and in the Hermes marketplace. The point is the receipt, not the tool.
+- **baton** — agent handoffs over ACP: quota, crash or auth failure, another harness continues with the context.
+- **Second Brain** — publishing notes as I write them instead of hoarding them. [The garden](https://borjaip.com/pkm/) is the live half.
 
 ---
 
