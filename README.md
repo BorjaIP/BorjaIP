@@ -24,7 +24,7 @@
 </picture>
 </p>
 
-**medha** writes the receipt, **chakshu** reads it back with the line to cite, **baton** hands the session to the next agent when this one dies. All three share the same substrate: the vault.
+Three tools, one substrate: the vault. Each arrow is what one of them hands to the next, so none of them can lie about what happened.
 
 ---
 

@@ -1,17 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="580" viewBox="0 0 760 580" role="img" aria-label="medha writes the receipt, chakshu reads it back, baton carries the session on: three loops inside the Second Brain">
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="540" viewBox="0 0 780 540" role="img" aria-label="medha, chakshu and baton: a loop around the Second Brain">
   <!-- brain glyph: Phosphor Icons, MIT License, https://github.com/phosphor-icons/core -->
-  <defs><marker id="arw" viewBox="0 0 10 10" refX="7.4" refY="5" markerWidth="5.6" markerHeight="5.6" orient="auto-start-reverse"><path d="M 0 1 L 8 5 L 0 9 z" fill="#de73be"/></marker></defs>
-  <g transform="translate(111.2,27.2) scale(2.1)"><path d="M246,124a54.13,54.13,0,0,0-32-49.33V72a46,46,0,0,0-86-22.67A46,46,0,0,0,42,72v2.67a54,54,0,0,0,0,98.63V176a46,46,0,0,0,86,22.67A46,46,0,0,0,214,176v-2.7A54.07,54.07,0,0,0,246,124ZM88,210a34,34,0,0,1-34-32.94A53.67,53.67,0,0,0,64,178h8a6,6,0,0,0,0-12H64A42,42,0,0,1,50,84.39a6,6,0,0,0,4-5.66V72a34,34,0,0,1,68,0v73.05A45.89,45.89,0,0,0,88,130a6,6,0,0,0,0,12,34,34,0,0,1,0,68Zm104-44h-8a6,6,0,0,0,0,12h8a53.67,53.67,0,0,0,10-.94A34,34,0,1,1,168,142a6,6,0,0,0,0-12,45.89,45.89,0,0,0-34,15.05V72a34,34,0,0,1,68,0v6.73a6,6,0,0,0,4,5.66A42,42,0,0,1,192,166Zm14-54a6,6,0,0,1-6,6h-4a34,34,0,0,1-34-34V80a6,6,0,0,1,12,0v4a22,22,0,0,0,22,22h4A6,6,0,0,1,206,112ZM60,118H56a6,6,0,0,1,0-12h4A22,22,0,0,0,82,84V80a6,6,0,0,1,12,0v4A34,34,0,0,1,60,118Z" fill="#de73be" fill-opacity="0.3"/></g>
-  <path d="M 372.0 197.9 Q 276.6 235.1 292.0 336.4" fill="none" stroke="#de73be" stroke-width="2" marker-end="url(#arw)"/>
-  <path d="M 299.0 352.0 Q 379.0 320.0 459.0 352.0" fill="none" stroke="#de73be" stroke-width="2" marker-end="url(#arw)"/>
-  <path d="M 469.0 338.1 Q 484.4 236.9 389.0 199.6" fill="none" stroke="#de73be" stroke-width="2" marker-end="url(#arw)"/>
-  <g font-family="-apple-system, 'Segoe UI', Ubuntu, sans-serif" font-size="18" font-weight="600" fill="#de73be" paint-order="stroke" stroke="#0d1117" stroke-width="5" stroke-linejoin="round">
-    <circle cx="380.0" cy="184.0" r="5.5" fill="#0d1117" stroke="#de73be" stroke-width="2.2" stroke-linejoin="round"/>
-    <text x="380.0" y="156.0" text-anchor="middle" dominant-baseline="middle">medha</text>
-    <circle cx="283.0" cy="352.0" r="5.5" fill="#0d1117" stroke="#de73be" stroke-width="2.2" stroke-linejoin="round"/>
-    <text x="261.0" y="356.0" text-anchor="end" dominant-baseline="middle">chakshu</text>
-    <circle cx="477.0" cy="352.0" r="5.5" fill="#0d1117" stroke="#de73be" stroke-width="2.2" stroke-linejoin="round"/>
-    <text x="499.0" y="356.0" text-anchor="start" dominant-baseline="middle">baton</text>
-    <text x="380" y="540" text-anchor="middle" font-size="12" font-weight="500" fill="#a8809a" letter-spacing="2.6" stroke="none">SECOND BRAIN</text>
+  <defs><marker id="arw" viewBox="0 0 10 10" refX="7.2" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1.2 L 8 5 L 0 8.8 z" fill="#ffffff"/></marker></defs>
+  <g transform="translate(287.6,203.6) scale(0.8)"><path d="M246,124a54.13,54.13,0,0,0-32-49.33V72a46,46,0,0,0-86-22.67A46,46,0,0,0,42,72v2.67a54,54,0,0,0,0,98.63V176a46,46,0,0,0,86,22.67A46,46,0,0,0,214,176v-2.7A54.07,54.07,0,0,0,246,124ZM88,210a34,34,0,0,1-34-32.94A53.67,53.67,0,0,0,64,178h8a6,6,0,0,0,0-12H64A42,42,0,0,1,50,84.39a6,6,0,0,0,4-5.66V72a34,34,0,0,1,68,0v73.05A45.89,45.89,0,0,0,88,130a6,6,0,0,0,0,12,34,34,0,0,1,0,68Zm104-44h-8a6,6,0,0,0,0,12h8a53.67,53.67,0,0,0,10-.94A34,34,0,1,1,168,142a6,6,0,0,0,0-12,45.89,45.89,0,0,0-34,15.05V72a34,34,0,0,1,68,0v6.73a6,6,0,0,0,4,5.66A42,42,0,0,1,192,166Zm14-54a6,6,0,0,1-6,6h-4a34,34,0,0,1-34-34V80a6,6,0,0,1,12,0v4a22,22,0,0,0,22,22h4A6,6,0,0,1,206,112ZM60,118H56a6,6,0,0,1,0-12h4A22,22,0,0,0,82,84V80a6,6,0,0,1,12,0v4A34,34,0,0,1,60,118Z" fill="#ffffff" fill-opacity="0.18"/></g>
+  <path d="M 381.8 98.9 Q 276.5 257.4 199.1 431.3" fill="none" stroke="#ffffff" stroke-width="1.5" marker-end="url(#arw)"/>
+  <text x="258.9" y="247.8" font-family="-apple-system, 'Segoe UI', Ubuntu, sans-serif" font-size="11.5" font-weight="500" fill="#a0a0a0" text-anchor="end" dominant-baseline="middle" paint-order="stroke" stroke="#0d1117" stroke-width="4">what the ledger holds</text>
+  <path d="M 207.0 448.0 Q 389.0 464.0 571.0 448.0" fill="none" stroke="#ffffff" stroke-width="1.5" marker-end="url(#arw)"/>
+  <text x="389.0" y="484.0" font-family="-apple-system, 'Segoe UI', Ubuntu, sans-serif" font-size="11.5" font-weight="500" fill="#a0a0a0" text-anchor="middle" dominant-baseline="middle" paint-order="stroke" stroke="#0d1117" stroke-width="4">what the next agent needs</text>
+  <path d="M 581.8 433.1 Q 504.5 259.2 399.1 100.7" fill="none" stroke="#ffffff" stroke-width="1.5" marker-end="url(#arw)"/>
+  <text x="522.0" y="249.5" font-family="-apple-system, 'Segoe UI', Ubuntu, sans-serif" font-size="11.5" font-weight="500" fill="#a0a0a0" text-anchor="start" dominant-baseline="middle" paint-order="stroke" stroke="#0d1117" stroke-width="4">what the run proved</text>
+  <g font-family="-apple-system, 'Segoe UI', Ubuntu, sans-serif" font-size="16" font-weight="600" fill="#ffffff" paint-order="stroke" stroke="#0d1117" stroke-width="5" stroke-linejoin="round">
+    <circle cx="390" cy="84" r="5" fill="#0d1117" stroke="#ffffff" stroke-width="2"/>
+    <text x="390" y="62" text-anchor="middle" dominant-baseline="middle">medha</text>
+    <circle cx="190" cy="448" r="5" fill="#0d1117" stroke="#ffffff" stroke-width="2"/>
+    <text x="190" y="474" text-anchor="middle" dominant-baseline="middle">chakshu</text>
+    <circle cx="590" cy="448" r="5" fill="#0d1117" stroke="#ffffff" stroke-width="2"/>
+    <text x="590" y="474" text-anchor="middle" dominant-baseline="middle">baton</text>
+    <text x="390" y="412" text-anchor="middle" font-size="11" font-weight="500" letter-spacing="2.2" fill="#a0a0a0" stroke="none">second brain</text>
   </g>
 </svg>
