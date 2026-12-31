@@ -16,22 +16,6 @@
 
 ---
 
-### Selected work
-
-| | What it is | Stack |
-|---|---|---|
-| [medha](https://github.com/BorjaIP/medha) | Done is not a claim, it is a receipt: a task ledger in plain Markdown where no agent closes a task without a link to the evidence | Rust · Obsidian |
-| [baton](https://github.com/BorjaIP/baton) | Hands a coding agent's session over to another harness when it hits a quota or dies, so the work does not stop | Python · ACP |
-| [chakshu](https://github.com/BorjaIP/chakshu) | Searches my vault and answers with the line to cite, or says it is not there | Python · RAG |
-| [prism](https://github.com/BorjaIP/prism) | Reviews GitHub PRs from the terminal: file tree, delta diffs, AI summaries | Python · Textual |
-| [bskills](https://github.com/BorjaIP/bskills) | Skills that turn the day's ops work into notes my Second Brain can search | Shell · Claude Code · Codex |
-| [pkm](https://github.com/BorjaIP/pkm) | The Second Brain itself: Zettelkasten notes published as a digital garden | Obsidian · Quartz |
-| [homelab](https://github.com/BorjaIP/homelab) | My infrastructure lab, everything as code, where I break things before work | Terraform · Kubernetes |
-
-More, with the longer version: [borjaip.com/projects](https://borjaip.com/projects/)
-
----
-
 ### Now
 
 _as of December 2026_
