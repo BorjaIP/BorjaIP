@@ -24,6 +24,12 @@
 </picture>
 </p>
 
+<p align="center">
+  <a href="https://github.com/BorjaIP/medha"><b>medha</b></a> — task ledger, done needs a receipt<br>
+  <a href="https://github.com/BorjaIP/chakshu"><b>chakshu</b></a> — read-only recall from the vault<br>
+  <a href="https://github.com/BorjaIP/baton"><b>baton</b></a> — handoff and coordination between agents
+</p>
+
 Three tools, one substrate: the vault. Each arrow is what one of them hands to the next, so none of them can lie about what happened.
 
 ---
